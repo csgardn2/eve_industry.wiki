@@ -1,0 +1,1 @@
+Placeholder for the EvE Industry Wiki.  Feel free to edit this if you feel the need to.
